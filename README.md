@@ -128,4 +128,3 @@ pytest -q
 
 The competition dataset is not redistributed. Use the files supplied through
 the official competition channel and follow the organizer's rules.
-
