@@ -1,0 +1,42 @@
+project_root: /workspace/viettel-ai-race-3dgs
+dataset_root: /workspace/viettel-ai-race-3dgs/dataset
+prepared_root: /workspace/viettel-ai-race-3dgs/work/prepared
+models_root: /workspace/viettel-ai-race-3dgs/work/models
+renders_root: /workspace/viettel-ai-race-3dgs/work/renders
+submission_root: /workspace/viettel-ai-race-3dgs/work/submission
+gaussian_repo: /workspace/gaussian-splatting
+gaussian_commit: 54c035f7834b564019656c3e3fcc3646292f727d
+
+# Run the short profile first on every scene, then use the holdout report to
+# select a profile for the final all-image training run.
+profiles:
+  quick:
+    iterations: 15000
+    densify_until_iter: 8000
+    antialiasing: true
+  standard_black:
+    iterations: 30000
+    densify_until_iter: 15000
+    antialiasing: true
+    white_background: false
+  standard_white:
+    iterations: 30000
+    densify_until_iter: 15000
+    antialiasing: true
+    white_background: true
+  strong_black:
+    iterations: 60000
+    densify_until_iter: 30000
+    densify_grad_threshold: 0.0001
+    antialiasing: true
+    white_background: false
+  strong_white:
+    iterations: 60000
+    densify_until_iter: 30000
+    densify_grad_threshold: 0.0001
+    antialiasing: true
+    white_background: true
+
+checkpoint_every: 5000
+render_chunk: 1
+force_png: false
