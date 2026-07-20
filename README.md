@@ -128,3 +128,9 @@ pytest -q
 
 The competition dataset is not redistributed. Use the files supplied through
 the official competition channel and follow the organizer's rules.
+
+## License
+
+The original code in this repository is released under the MIT License.
+Graphdeco 3DGS, COLMAP, LPIPS, the competition dataset, and organizer materials
+retain their respective licenses and terms.
